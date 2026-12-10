@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Auto Brilho - Serviços de pintura automotiva, polimento e retoques.">
+    <meta name="theme-color" content="#0E2140">
+    <title>Cards Veneza 🚗| Pintura Automotiva</title>
+ 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap%22 rel="stylesheet">
+ 
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+ 
+<body>
+ 
+    <header class="header">
+        <div class="container header-content">
+ 
+            <a href="#inicio" class="logo">
+                CARDS <span>VENEZA</span>
+            </a>
+ 
+            <button class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="navigation">
+                ☰
+            </button>
+ 
+            <nav class="navigation" id="navigation">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#contato">Contato</a>
+            </nav>
+ 
+        </div>
+    </header>
+ 
+    <main>
+ 
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <div>
+                    <p class="subtitle">CUIDAMOS DO SEU AUTOMÓVEL</p>
+ 
+                    <h1>
+                        Seu carro com aparência
+                        <span>renovada.</span>
+                    </h1>
+ 
+                    <p>
+                        Qualidade, profissionalismo e cuidado em
+                        cada detalhe da pintura do seu veículo.
+                    </p>
+ 
+                    <a href="#contato" class="button">
+                        Solicitar orçamento
+                    </a>
+                </div>
+            </div>
+        </section>
+ 
+        <section class="section about" id="sobre">
+            <div class="container">
+                <p class="section-subtitle">QUEM SOMOS</p>
+                <h2>Sobre a Auto Brilho</h2>
+ 
+                <p class="section-description">
+                    A Auto Brilho é uma oficina especializada em
+                    serviços de estética automotiva. Nosso objetivo
+                    é oferecer qualidade, atenção aos detalhes e
+                    satisfação aos nossos clientes.
+                </p>
+            </div>
+        </section>
+ 
+        <section class="section services" id="servicos">
+            <div class="container">
+                <p class="section-subtitle">O QUE FAZEMOS</p>
+                <h2>Nossos serviços</h2>
+ 
+                <div class="services-grid">
+ 
+                    <article class="service-card">
+                        <div class="service-icon">🎨</div>
+                        <h3>Pintura automotiva</h3>
+                        <p>
+                            Renovação da pintura do veículo com
+                            atenção ao acabamento.
+                        </p>
+                    </article>
+ 
+                    <article class="service-card">
+                        <div class="service-icon">✨</div>
+                        <h3>Polimento</h3>
+                        <p>
+                            Cuidado com a aparência e o brilho
+                            da pintura automotiva.
+                        </p>
+                    </article>
+ 
+                    <article class="service-card">
+                        <div class="service-icon">🔧</div>
+                        <h3>Pequenos retoques</h3>
+                        <p>
+                            Correção de pequenos danos e
+                            imperfeições na pintura.
+                        </p>
+                    </article>
+ 
+                    <article class="service-card">
+                        <div class="service-icon">🚘</div>
+                        <h3>Reparação estética</h3>
+                        <p>
+                            Serviços para melhorar a aparência
+                            externa do automóvel.
+                        </p>
+                    </article>
+ 
+                </div>
+            </div>
+        </section>
+ 
+        <section class="section gallery" id="galeria">
+            <div class="container">
+                <p class="section-subtitle">NOSSO TRABALHO</p>
+                <h2>Galeria</h2>
+ 
+                <p class="section-description">
+                    Confira alguns exemplos de trabalhos
+                    de pintura e estética automotiva.
+                </p>
+ 
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img
+                            src="imagem.jpg"
+                            loading="lazy">
+                    </div>
+ 
+                    <div class="gallery-item">
+                        <img
+                            src="carro.jpg"
+                            loading="lazy">
+                    </div>
+ 
+                    <div class="gallery-item">
+                        <img
+                            src="formula.jpg"
+                            loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+ 
+        <section class="section contact" id="contato">
+            <div class="container">
+                <p class="section-subtitle">FALE CONOSCO</p>
+                <h2>Solicite seu orçamento</h2>
+ 
+                <p class="section-description">
+                    Preencha os dados abaixo e envie sua
+                    solicitação pelo WhatsApp.
+                </p>
+ 
+                <form id="contact-form">
+ 
+                    <label for="name">Nome</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Digite seu nome"
+                        required>
+ 
+                    <label for="phone">Telefone</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Digite seu telefone"
+                        required>
+ 
+                    <label for="service">Serviço desejado</label>
+                    <select id="service" name="service" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="Pintura automotiva">Pintura automotiva</option>
+                        <option value="Polimento">Polimento</option>
+                        <option value="Pequenos retoques">Pequenos retoques</option>
+                        <option value="Reparação estética">Reparação estética</option>
+                    </select>
+ 
+                    <label for="message">Mensagem</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Conte como podemos ajudar"
+                        required></textarea>
+ 
+                    <button type="submit" class="button">
+                        Enviar pelo WhatsApp
+                    </button>
+ 
+                    <p id="form-feedback" role="status" aria-live="polite"></p>
+ 
+                </form>
+            </div>
+        </section>
+ 
+    </main>
+ 
+    <footer class="footer">
+        <div class="container">
+            <a href="#inicio" class="logo">
+                AUTO <span>BRILHO</span>
+            </a>
+ 
+            <p>
+                © <span id="current-year"></span>
+                Auto Brilho. Todos os direitos reservados.
+            </p>
+ 
+            <a href="#inicio">Voltar ao início ↑</a>
+        </div>
+    </footer>
+ 
+</body>
+</html>
+ 
